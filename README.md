@@ -77,3 +77,7 @@ La messagerie demeure **interne** : elle ne fournit toujours pas de livraison SM
 Le projet Pages `warlike-mail.pages.dev` ne déploie **pas** le serveur applicatif Vinext. Il héberge une page statique de statut dans `pages-public/` et une fonction de diagnostic en lecture seule dans `functions/api/health.js`. La configuration Pages utilise `exit 0` et le dossier de sortie `pages-public` ; les réponses de santé sont intentionnellement `503` tant que l'application Workers et ses bindings ne sont pas déployés dans un environnement compatible. **Ne pas interpréter un déploiement Pages réussi comme une messagerie fonctionnelle.**
 
 Pour l'application complète, utiliser une cible Cloudflare Workers compatible Vinext, appliquer les migrations D1 et configurer secrets, bindings et fournisseur d'identité fiable. L'hébergement privé Sites existant est une plateforme distincte.
+
+## Règles du dépôt
+
+Les règles à suivre pour modifier ce dépôt sont dans [AGENTS.md](AGENTS.md).
